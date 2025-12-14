@@ -1,0 +1,7 @@
+{
+  "name": "Red Sea Camels",
+  "description": "A collaborative cycling group performance tracker and AI coaching assistant powered by Gemini. Analyze ride data, compare group stats, and get personalized training advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
